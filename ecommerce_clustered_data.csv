@@ -1,0 +1,501 @@
+Product_Name,Price,Category,Rating,Number_of_Reviews,Price_Category,Rating_Category,Popularity_Score,Cluster
+Modern Tool 0,193.52,Electronics,2.3,823.0,Premium,Average,15.442592218791784,3
+Deluxe Product 1,475.85,Electronics,4.3,155.0,Luxury,Excellent,21.71438083117301,2
+Budget Device 2,368.68,Electronics,2.5,366.0,Luxury,Average,14.763404620136427,1
+Budget Product 3,303.34,Sports,1.1,718.0,Luxury,Poor,7.235647493493152,3
+Smart Tool 4,86.45,Home & Kitchen,4.3,901.0,Mid-Range,Excellent,29.25984243626928,0
+Luxury Product 5,86.44,Sports,2.4,619.0,Mid-Range,Average,15.43132674729393,3
+Luxury Gadget 6,38.46,Home & Kitchen,4.1,250.0,Budget,Excellent,22.65435705044031,0
+Classic Item 7,434.43,Sports,2.5,956.0,Luxury,Average,17.159508478632386,2
+Elite Product 8,304.55,Sports,4.4,915.0,Luxury,Excellent,30.008072004566174,2
+Deluxe Item 9,356.96,Clothing,1.9,881.0,Luxury,Poor,12.886164906412903,3
+Pro Item 10,20.09,Sports,4.9,333.0,Budget,Excellent,28.474590865585835,0
+Modern Product 11,485.26,Books,4.1,641.0,Luxury,Excellent,26.504812045128837,2
+Modern Tool 12,417.9,Clothing,1.5,968.0,Luxury,Poor,10.314396917836149,3
+Standard Item 13,114.05,Sports,3.3,510.0,Mid-Range,Good,20.580019647672223,0
+Standard Gadget 14,99.09,Electronics,4.9,292.0,Mid-Range,Excellent,27.832845784183633,0
+Smart Device 15,99.87,Books,2.9,19.0,Mid-Range,Average,8.687623593306574,1
+Smart Product 16,159.08,Books,1.7,281.0,Premium,Poor,9.591242020594793,1
+Classic Tool 17,267.13,Books,2.9,796.0,Premium,Average,19.374478568491625,2
+Smart Tool 18,221.65,Clothing,3.0,0.0,Premium,Average,0.0,1
+Luxury Product 19,152.7,Sports,4.0,118.0,Premium,Good,19.11649397244612,1
+Standard Tool 20,309.81,Sports,3.8,34.0,Luxury,Good,13.51032263365977,1
+Premium Device 21,78.35,Electronics,2.6,197.0,Mid-Range,Average,13.749494279805791,1
+Deluxe Item 22,153.15,Electronics,1.9,484.0,Premium,Poor,11.749882892781217,3
+Smart Gadget 23,189.52,Books,3.6,756.0,Premium,Good,23.865707712374814,0
+Modern Device 24,233.47,Electronics,2.7,58.0,Premium,Average,11.009351098545444,1
+Smart Device 25,394.74,Clothing,1.5,836.0,Luxury,Poor,10.094736105734214,3
+Smart Device 26,107.84,Sports,4.6,160.0,Mid-Range,Excellent,23.37446007892853,0
+Modern Gadget 27,261.97,Books,3.8,690.0,Premium,Good,24.844931330317145,2
+Classic Tool 28,300.28,Electronics,3.7,205.0,Luxury,Good,19.71314182452145,1
+Elite Tool 29,32.76,Clothing,4.3,11.0,Budget,Excellent,10.685098594088402,1
+Deluxe Gadget 30,307.7,Clothing,3.1,489.0,Luxury,Good,19.202656712424485,2
+Luxury Gadget 31,93.56,Electronics,4.3,275.0,Mid-Range,Excellent,24.16772372258374,0
+Standard Tool 32,41.88,Sports,3.0,692.0,Budget,Average,19.62308999756971,0
+Modern Gadget 33,474.95,Electronics,1.3,241.0,Luxury,Poor,7.135619044003693,1
+Elite Device 34,483.16,Books,2.6,215.0,Luxury,Average,13.97572385997883,1
+Luxury Item 35,406.11,Electronics,3.0,250.0,Luxury,Average,16.576358817395352,1
+Elite Gadget 36,159.26,Clothing,3.9,810.0,Premium,Good,26.12324541105011,0
+Classic Gadget 37,57.86,Electronics,1.4,125.0,Mid-Range,Poor,6.7707946697320684,1
+Deluxe Product 38,345.27,Sports,1.6,993.0,Luxury,Poor,11.04277953065052,3
+Elite Item 39,225.67,Home & Kitchen,2.1,216.0,Premium,Average,11.297784442434965,1
+Standard Device 40,69.8,Electronics,2.1,305.0,Mid-Range,Average,12.0195287141,1
+Smart Product 41,252.64,Sports,3.9,796.0,Premium,Good,26.05533324728184,0
+Classic Device 42,26.85,Sports,2.0,184.0,Budget,Poor,10.440711650156649,1
+Budget Item 43,455.57,Clothing,3.5,38.0,Luxury,Good,12.822465761453762,1
+Premium Product 44,136.8,Sports,3.0,222.0,Mid-Range,Average,16.221515314380355,1
+Elite Item 45,334.64,Sports,3.3,183.0,Luxury,Good,17.20928800010965,1
+Pro Device 46,162.74,Sports,4.4,494.0,Premium,Excellent,27.300054155302238,0
+Premium Gadget 47,264.83,Sports,2.6,426.0,Premium,Average,15.747638434394425,1
+Standard Item 48,277.89,Books,4.1,177.0,Premium,Excellent,21.245312556197547,2
+Luxury Tool 49,100.58,Books,2.7,918.0,Mid-Range,Average,18.422872530360355,0
+Deluxe Tool 50,485.1,Clothing,2.4,427.0,Luxury,Average,14.541895669396311,2
+Budget Item 51,389.82,Electronics,4.8,293.0,Luxury,Excellent,27.28118288322567,2
+Budget Tool 52,470.35,Sports,1.7,851.0,Luxury,Poor,11.470897095609836,3
+Standard Product 53,448.47,Electronics,1.4,150.0,Luxury,Poor,7.0241917715408935,1
+Luxury Device 54,302.97,Electronics,4.1,383.0,Luxury,Excellent,24.397634465609677,2
+Elite Gadget 55,461.72,Clothing,1.3,637.0,Luxury,Poor,8.395839768348226,3
+Standard Product 56,53.36,Sports,4.3,812.0,Mid-Range,Excellent,28.813143771055582,0
+Deluxe Device 57,106.03,Sports,2.7,307.0,Mid-Range,Average,15.47126941402865,1
+Pro Item 58,32.16,Home & Kitchen,4.7,335.0,Budget,Excellent,27.34042245182706,0
+Modern Product 59,169.41,Electronics,3.9,945.0,Premium,Good,26.723746019302325,0
+Elite Gadget 60,200.45,Electronics,3.4,745.0,Premium,Good,22.490067040692786,0
+Deluxe Product 61,142.96,Books,4.8,891.0,Mid-Range,Excellent,32.60863743638404,0
+Budget Device 62,416.08,Home & Kitchen,2.6,374.0,Luxury,Average,15.410007667523068,1
+Classic Gadget 63,184.81,Books,4.8,7.0,Premium,Excellent,9.981319400063212,1
+Smart Device 64,147.66,Books,1.5,340.0,Mid-Range,Poor,8.747823715925275,3
+Modern Item 65,275.92,Books,2.9,128.0,Premium,Average,14.093455972648849,1
+Budget Product 66,79.05,Clothing,2.1,775.0,Mid-Range,Average,13.97372029238476,3
+Luxury Product 67,403.08,Clothing,3.2,668.0,Luxury,Good,20.818508992410333,2
+Standard Item 68,46.53,Books,1.6,351.0,Budget,Poor,9.381809880956956,3
+Luxury Item 69,493.57,Home & Kitchen,4.4,357.0,Luxury,Excellent,25.874345140163083,2
+Elite Gadget 70,388.4,Electronics,4.4,516.0,Luxury,Excellent,27.49138864783709,2
+Modern Gadget 71,107.37,Home & Kitchen,4.8,494.0,Mid-Range,Excellent,29.78187726032971,0
+Budget Tool 72,12.71,Sports,1.6,85.0,Budget,Poor,7.126955674005612,1
+Budget Item 73,409.58,Clothing,3.5,174.0,Luxury,Good,18.0767509087323,1
+Smart Item 74,356.36,Electronics,2.9,801.0,Luxury,Average,19.392614962812893,2
+Deluxe Gadget 75,367.21,Electronics,2.4,192.0,Luxury,Average,12.630456453371725,1
+Modern Device 76,387.92,Sports,2.4,310.0,Luxury,Average,13.77550298923016,1
+Classic Product 77,46.28,Sports,2.7,118.0,Budget,Average,12.903633431401131,1
+Standard Tool 78,185.65,Books,3.8,217.0,Premium,Good,20.46108123859854,1
+Pro Tool 79,66.78,Clothing,3.4,426.0,Mid-Range,Good,20.593065644977322,0
+Deluxe Product 80,432.92,Clothing,2.8,969.0,Luxury,Average,19.2564290001928,2
+Elite Item 81,315.42,Home & Kitchen,1.3,413.0,Luxury,Poor,7.833625765972909,3
+Classic Tool 82,172.14,Books,1.3,113.0,Premium,Poor,6.1570579829128445,1
+Elite Product 83,41.14,Books,1.0,977.0,Budget,Poor,6.885509670034818,3
+Classic Product 84,162.38,Books,4.9,0.0,Premium,Excellent,0.0,1
+Modern Gadget 85,169.34,Books,1.0,537.0,Premium,Poor,6.2878585601617845,3
+Pro Tool 86,367.51,Clothing,1.4,647.0,Luxury,Poor,9.063446974893184,3
+Deluxe Tool 87,322.4,Clothing,2.3,302.0,Luxury,Average,13.141585452671547,1
+Luxury Product 88,444.73,Books,4.2,743.0,Luxury,Excellent,27.770572346298987,2
+Budget Tool 89,241.39,Home & Kitchen,4.8,880.0,Premium,Excellent,32.54907660449366,0
+Standard Device 90,68.6,Electronics,4.2,0.0,Mid-Range,Excellent,0.0,1
+Budget Item 91,359.49,Electronics,3.8,986.0,Luxury,Good,26.19974614984723,2
+Deluxe Tool 92,382.78,Home & Kitchen,3.1,839.0,Luxury,Good,20.873545864695814,2
+Smart Gadget 93,285.03,Books,1.3,344.0,Premium,Poor,7.596607742140768,3
+Smart Gadget 94,387.77,Clothing,4.8,813.0,Luxury,Excellent,32.16940975681219,2
+Smart Item 95,251.96,Electronics,4.0,963.0,Premium,Good,27.484365178442182,0
+Budget Product 96,266.14,Sports,3.6,800.0,Premium,Good,24.069099409446096,2
+Smart Product 97,219.5,Sports,4.0,0.0,Premium,Good,0.0,1
+Modern Tool 98,22.46,Home & Kitchen,3.9,146.0,Budget,Good,19.46268708843707,0
+Modern Device 99,62.87,Books,3.5,286.0,Mid-Range,Good,19.808187755158674,0
+Deluxe Device 100,25.4,Electronics,4.9,975.0,Budget,Excellent,33.728966673424154,0
+Modern Item 101,321.84,Books,4.6,653.0,Luxury,Excellent,29.822293816703112,2
+Luxury Item 102,164.03,Electronics,3.6,52.0,Premium,Good,14.29305088878764,1
+Standard Device 103,259.2,Home & Kitchen,3.8,303.0,Premium,Good,21.72470526534364,2
+Classic Device 104,454.71,Home & Kitchen,1.2,68.0,Luxury,Poor,5.080927805516711,1
+Budget Device 105,132.15,Sports,3.7,360.0,Mid-Range,Good,21.788848445831658,0
+Luxury Tool 106,211.09,Books,1.2,601.0,Premium,Poor,7.680308934370585,3
+Budget Gadget 107,380.22,Sports,3.4,957.0,Luxury,Good,23.340482445100925,2
+Smart Tool 108,122.11,Books,5.0,219.0,Mid-Range,Excellent,26.96813773176181,0
+Pro Tool 109,47.72,Sports,3.2,961.0,Budget,Good,21.980846242130262,0
+Deluxe Device 110,151.98,Clothing,2.9,703.0,Premium,Average,19.014657232858323,0
+Smart Product 111,89.0,Clothing,2.3,965.0,Mid-Range,Average,15.808276818688789,3
+Premium Product 112,465.55,Clothing,1.5,574.0,Luxury,Poor,9.531555061196027,3
+Modern Item 113,405.98,Clothing,3.9,584.0,Luxury,Good,24.84928620420424,2
+Premium Item 114,320.37,Electronics,1.8,160.0,Luxury,Poor,9.146527856972034,1
+Standard Item 115,437.02,Clothing,1.5,680.0,Luxury,Poor,9.785343459224269,3
+Luxury Item 116,403.8,Home & Kitchen,2.7,88.0,Luxury,Average,12.119318198276778,1
+Smart Tool 117,101.42,Home & Kitchen,4.2,687.0,Mid-Range,Excellent,27.441913119320045,0
+Pro Device 118,447.35,Electronics,4.0,780.0,Luxury,Good,26.642300599358745,2
+Classic Item 119,274.28,Clothing,1.2,584.0,Premium,Poor,7.645934216678228,3
+Deluxe Product 120,405.65,Clothing,2.8,756.0,Luxury,Average,18.562217109624854,2
+Standard Item 121,449.08,Clothing,3.1,588.0,Luxury,Good,19.773121169319918,2
+Budget Item 122,165.82,Sports,3.6,158.0,Premium,Good,18.248055127992835,1
+Premium Product 123,63.93,Books,3.6,488.0,Mid-Range,Good,22.29250496210954,0
+Deluxe Gadget 124,121.69,Sports,2.5,970.0,Mid-Range,Average,17.195816170728314,3
+Smart Gadget 125,219.28,Books,3.2,323.0,Premium,Good,18.498379250535454,1
+Luxury Device 126,410.83,Clothing,3.1,609.0,Luxury,Good,19.881722767218807,2
+Standard Tool 127,431.76,Clothing,4.5,380.0,Luxury,Excellent,26.742597188070157,2
+Standard Gadget 128,13.41,Sports,3.1,101.0,Budget,Good,14.33741572118124,1
+Smart Product 129,260.27,Sports,2.8,493.0,Premium,Average,17.367099448126183,1
+Standard Device 130,214.53,Books,2.6,643.0,Premium,Average,16.816016687871322,3
+Modern Tool 131,118.83,Home & Kitchen,3.3,613.0,Mid-Range,Good,21.185983262885568,0
+Premium Device 132,68.73,Books,4.2,18.0,Mid-Range,Excellent,12.36664371249905,1
+Pro Tool 133,175.43,Sports,3.2,453.0,Premium,Good,19.577911033732317,0
+Budget Device 134,472.03,Sports,3.6,481.0,Luxury,Good,22.24059881058216,2
+Classic Tool 135,168.37,Electronics,4.0,593.0,Premium,Good,25.54751727745058,0
+Budget Device 136,264.21,Sports,3.1,396.0,Premium,Good,18.55020247013029,1
+Deluxe Product 137,354.48,Electronics,2.7,278.0,Luxury,Average,15.204271810917687,1
+Classic Gadget 138,188.18,Home & Kitchen,4.5,850.0,Premium,Excellent,30.358854578580186,0
+Classic Item 139,486.17,Books,2.7,364.0,Luxury,Average,15.929722854672727,2
+Premium Device 140,481.6,Books,2.8,330.0,Luxury,Average,16.245931451055775,2
+Deluxe Product 141,133.37,Electronics,5.0,640.0,Mid-Range,Excellent,32.31514728460335,0
+Deluxe Tool 142,253.65,Books,1.0,343.0,Premium,Poor,5.840641657373398,3
+Smart Device 143,157.43,Sports,1.7,821.0,Premium,Poor,11.409958671595504,3
+Smart Gadget 144,149.57,Clothing,2.5,454.0,Mid-Range,Average,15.300743547377376,1
+Standard Gadget 145,28.07,Electronics,4.7,600.0,Budget,Excellent,30.073396192315478,0
+Standard Product 146,308.69,Books,1.3,724.0,Luxury,Poor,8.562023151311077,3
+Modern Gadget 147,256.31,Electronics,1.0,654.0,Premium,Poor,6.484635235635252,3
+Budget Product 148,35.22,Electronics,1.2,64.0,Budget,Poor,5.009264723874764,1
+Luxury Item 149,146.54,Clothing,1.4,75.0,Mid-Range,Poor,6.063026676400863,1
+Pro Item 150,455.05,Sports,1.2,710.0,Luxury,Poor,7.880006915763889,3
+Classic Item 151,127.39,Electronics,2.9,142.0,Mid-Range,Average,14.392249427753729,1
+Standard Product 152,81.0,Books,3.3,916.0,Mid-Range,Good,22.509654658446333,0
+Modern Tool 153,249.83,Home & Kitchen,2.1,914.0,Premium,Average,14.319740537078594,3
+Deluxe Tool 154,492.97,Electronics,2.6,827.0,Luxury,Average,17.469434201401675,2
+Smart Product 155,128.61,Electronics,1.4,604.0,Mid-Range,Poor,8.967319841243178,3
+Budget Tool 156,339.35,Clothing,2.3,472.0,Luxury,Average,14.165919393531444,3
+Pro Product 157,383.19,Sports,3.1,416.0,Luxury,Good,18.702567287576287,2
+Pro Device 158,126.44,Home & Kitchen,3.9,304.0,Mid-Range,Good,22.309215928768907,0
+Modern Device 159,366.83,Books,1.0,735.0,Luxury,Poor,6.601230118728877,3
+Smart Item 160,190.21,Home & Kitchen,2.9,496.0,Premium,Average,18.004911075680223,0
+Classic Gadget 161,319.83,Books,2.2,290.0,Luxury,Average,12.481311187777285,1
+Deluxe Product 162,320.43,Sports,4.4,939.0,Luxury,Excellent,30.12187145116182,2
+Budget Device 163,272.53,Books,3.9,101.0,Premium,Good,18.037393971808655,1
+Elite Product 164,54.24,Clothing,3.4,985.0,Mid-Range,Good,23.438431605648958,0
+Luxury Product 165,419.3,Clothing,2.1,266.0,Luxury,Average,11.733222182640525,1
+Luxury Tool 166,167.18,Clothing,4.6,866.0,Premium,Excellent,31.119179293190488,0
+Premium Device 167,101.39,Clothing,1.2,967.0,Mid-Range,Poor,8.250278504731892,3
+Budget Item 168,29.98,Home & Kitchen,1.4,621.0,Budget,Poor,9.00611612983485,3
+Modern Item 169,299.54,Sports,2.6,973.0,Premium,Average,17.891669389470593,3
+Classic Tool 170,342.01,Books,1.5,841.0,Luxury,Poor,10.10367002136349,3
+Premium Item 171,18.13,Books,4.8,961.0,Budget,Excellent,32.97126936319539,0
+Deluxe Tool 172,260.93,Clothing,4.2,941.0,Premium,Excellent,28.761622153220728,0
+Classic Device 173,120.98,Clothing,2.0,776.0,Mid-Range,Poor,13.310880700735295,3
+Modern Tool 174,326.13,Electronics,3.4,2.0,Luxury,Good,3.7352817814715733,1
+Budget Tool 175,95.44,Sports,4.9,84.0,Mid-Range,Excellent,21.768991156802553,0
+Elite Tool 176,348.56,Home & Kitchen,4.5,793.0,Luxury,Excellent,30.046875575612113,2
+Standard Item 177,199.5,Books,3.4,327.0,Premium,Good,19.69624626850609,1
+Classic Item 178,469.0,Electronics,4.6,815.0,Luxury,Excellent,30.84030603283489,2
+Budget Gadget 179,77.39,Electronics,5.0,449.0,Mid-Range,Excellent,30.546237913821827,0
+Smart Device 180,177.12,Books,4.0,453.0,Premium,Good,24.472388792165393,0
+Pro Item 181,65.6,Home & Kitchen,1.3,923.0,Mid-Range,Poor,8.877325693134189,3
+Deluxe Product 182,463.1,Electronics,2.6,628.0,Luxury,Average,16.754741267421146,2
+Modern Device 183,439.9,Electronics,4.4,220.0,Luxury,Excellent,23.751915886678113,2
+Budget Item 184,136.39,Sports,1.9,153.0,Mid-Range,Poor,9.570209944585896,1
+Pro Item 185,333.39,Home & Kitchen,4.3,664.0,Luxury,Excellent,27.949084274820173,2
+Modern Gadget 186,410.44,Electronics,1.5,11.0,Luxury,Poor,3.7273599746820008,1
+Luxury Item 187,282.05,Home & Kitchen,1.2,132.0,Premium,Poor,5.8684189538661045,1
+Elite Product 188,269.53,Books,2.5,993.0,Premium,Average,17.254343016641435,3
+Deluxe Device 189,128.51,Clothing,1.1,303.0,Mid-Range,Poor,6.288730471546844,3
+Premium Tool 190,55.62,Electronics,4.8,292.0,Mid-Range,Excellent,27.264828523281924,0
+Luxury Product 191,449.64,Sports,4.3,974.0,Luxury,Excellent,29.59448112529074,2
+Pro Device 192,451.2,Books,4.2,299.0,Luxury,Excellent,23.955886393556046,2
+Standard Tool 193,320.22,Home & Kitchen,3.5,739.0,Luxury,Good,23.123275651693753,2
+Classic Tool 194,176.12,Books,1.9,782.0,Premium,Poor,12.659952122382524,3
+Smart Product 195,181.11,Electronics,3.1,42.0,Premium,Good,11.659720358650043,1
+Deluxe Gadget 196,365.72,Home & Kitchen,3.4,943.0,Luxury,Good,23.2904289648947,2
+Modern Gadget 197,449.58,Clothing,3.1,342.0,Luxury,Good,18.096964386214413,2
+Deluxe Item 198,444.67,Books,2.0,325.0,Luxury,Poor,11.573794762733415,1
+Pro Item 199,392.14,Electronics,3.1,813.0,Luxury,Good,20.776077134607874,2
+Budget Item 200,324.6,Sports,3.0,497.0,Luxury,Average,18.63180023107396,2
+Standard Product 201,51.23,Home & Kitchen,5.0,363.0,Mid-Range,Excellent,29.4857693381837,0
+Deluxe Product 202,89.2,Books,4.6,890.0,Mid-Range,Excellent,31.244784366365717,0
+Luxury Item 203,450.29,Books,2.9,426.0,Luxury,Average,17.56467363836301,2
+Elite Device 204,307.15,Clothing,3.5,20.0,Luxury,Good,10.65582853203198,1
+Deluxe Gadget 205,14.51,Clothing,4.0,406.0,Budget,Good,24.03525274177038,0
+Premium Device 206,59.72,Sports,1.1,618.0,Mid-Range,Poor,7.070915799953056,3
+Elite Item 207,335.12,Sports,4.6,335.0,Luxury,Excellent,26.758711335830736,2
+Modern Item 208,12.48,Electronics,4.4,814.0,Budget,Excellent,29.4940276982598,0
+Budget Gadget 209,88.8,Electronics,2.8,116.0,Mid-Range,Average,13.334087017433717,1
+Smart Item 210,278.88,Sports,2.6,123.0,Premium,Average,12.532732070573097,1
+Premium Tool 211,349.03,Sports,2.1,398.0,Luxury,Average,12.576818975468715,3
+Luxury Tool 212,329.46,Home & Kitchen,2.9,792.0,Luxury,Average,19.359887342741057,2
+Classic Gadget 213,119.89,Clothing,1.2,803.0,Mid-Range,Poor,8.02751912301476,3
+Smart Product 214,358.97,Electronics,4.4,714.0,Luxury,Excellent,28.918043187853634,2
+Modern Gadget 215,126.25,Clothing,1.1,50.0,Mid-Range,Poor,4.325008195996759,1
+Deluxe Device 216,169.45,Clothing,2.3,782.0,Premium,Average,15.325205200778845,3
+Smart Gadget 217,375.78,Sports,4.7,323.0,Luxury,Excellent,27.169494524223946,2
+Smart Device 218,328.32,Home & Kitchen,3.9,788.0,Luxury,Good,26.01598865129891,2
+Standard Device 219,426.12,Books,2.1,140.0,Luxury,Average,10.392395769794154,1
+Budget Device 220,332.23,Home & Kitchen,2.0,469.0,Luxury,Poor,12.305465389408209,3
+Pro Gadget 221,288.47,Home & Kitchen,1.0,786.0,Premium,Poor,6.668228248417403,3
+Modern Tool 222,55.9,Clothing,3.8,801.0,Mid-Range,Good,25.411012709892756,0
+Luxury Gadget 223,190.18,Home & Kitchen,1.2,333.0,Premium,Poor,6.973369191572041,3
+Elite Product 224,139.95,Electronics,3.1,892.0,Mid-Range,Good,21.063218400717147,0
+Elite Gadget 225,129.55,Clothing,4.8,963.0,Mid-Range,Excellent,32.98123821413062,0
+Modern Product 226,486.78,Electronics,1.4,372.0,Luxury,Poor,8.290209787501341,3
+Luxury Item 227,202.62,Books,4.6,563.0,Premium,Excellent,29.14124955689107,0
+Standard Tool 228,447.1,Clothing,5.0,493.0,Luxury,Excellent,31.012677585939613,2
+Elite Item 229,319.26,Books,1.2,538.0,Luxury,Poor,7.547658685090797,3
+Deluxe Product 230,399.46,Clothing,4.5,668.0,Luxury,Excellent,29.27602827057703,2
+Standard Item 231,256.29,Sports,3.1,750.0,Premium,Good,20.526357520468817,2
+Premium Item 232,292.68,Home & Kitchen,4.6,155.0,Premium,Excellent,23.229337633347868,2
+Pro Gadget 233,251.33,Sports,3.3,290.0,Premium,Good,18.721966781665927,1
+Smart Device 234,105.67,Books,3.6,647.0,Mid-Range,Good,23.30600650686819,0
+Classic Tool 235,364.0,Home & Kitchen,3.2,0.0,Luxury,Good,0.0,1
+Modern Item 236,147.58,Clothing,4.5,105.0,Mid-Range,Excellent,20.9854759235043,0
+Modern Product 237,21.91,Home & Kitchen,3.9,419.0,Budget,Good,23.556993373981914,0
+Standard Gadget 238,326.28,Electronics,3.1,669.0,Luxury,Good,20.172560908393535,2
+Luxury Item 239,96.78,Home & Kitchen,4.5,657.0,Mid-Range,Excellent,29.201422190963928,0
+Standard Product 240,470.82,Electronics,2.0,1.0,Luxury,Poor,1.3862943611198906,1
+Deluxe Gadget 241,477.43,Home & Kitchen,1.6,944.0,Luxury,Poor,10.961895883989989,3
+Deluxe Product 242,458.28,Electronics,1.6,588.0,Luxury,Poor,10.205481893842538,3
+Modern Device 243,191.38,Books,2.3,643.0,Premium,Average,14.875707070040013,3
+Budget Tool 244,17.57,Sports,2.0,89.0,Budget,Poor,8.99961934066053,1
+Elite Tool 245,464.88,Clothing,4.7,344.0,Luxury,Excellent,27.464658760047392,2
+Budget Item 246,219.81,Home & Kitchen,1.4,349.0,Premium,Poor,8.201106416276842,3
+Classic Gadget 247,483.66,Sports,3.8,458.0,Luxury,Good,23.29039079823007,2
+Smart Tool 248,482.17,Clothing,1.8,262.0,Luxury,Poor,10.029877257919976,1
+Smart Tool 249,427.97,Clothing,4.5,350.0,Luxury,Excellent,26.373538005596394,2
+Premium Tool 250,154.28,Electronics,4.8,107.0,Premium,Excellent,22.474229890196256,0
+Premium Gadget 251,198.7,Books,2.9,585.0,Premium,Average,18.482627389773334,0
+Classic Gadget 252,427.06,Books,4.5,38.0,Luxury,Excellent,16.486027407583407,1
+Deluxe Product 253,165.29,Sports,1.0,908.0,Premium,Poor,6.812345094177479,3
+Luxury Gadget 254,93.05,Books,4.3,158.0,Mid-Range,Excellent,21.796288069546996,0
+Deluxe Device 255,282.83,Home & Kitchen,1.9,582.0,Premium,Poor,12.099555654065934,3
+Premium Gadget 256,468.72,Books,4.6,958.0,Luxury,Excellent,31.583098944463813,2
+Smart Device 257,351.05,Sports,1.0,311.0,Luxury,Poor,5.7430031878094825,3
+Luxury Item 258,289.33,Books,3.2,240.0,Premium,Good,17.551350187170097,1
+Premium Device 259,57.62,Home & Kitchen,4.0,937.0,Mid-Range,Good,27.3749997960249,0
+Smart Tool 260,311.35,Electronics,2.0,444.0,Luxury,Poor,12.19614856433248,3
+Pro Device 261,495.13,Sports,1.8,297.0,Luxury,Poor,10.25476827570973,1
+Modern Item 262,78.64,Electronics,1.3,951.0,Mid-Range,Poor,8.916134545228775,3
+Classic Tool 263,263.98,Electronics,2.3,35.0,Premium,Average,8.242093558449053,1
+Luxury Item 264,439.91,Electronics,3.2,83.0,Luxury,Good,14.178613756298603,1
+Budget Item 265,372.98,Clothing,1.5,451.0,Luxury,Poor,9.170523269748347,3
+Deluxe Product 266,351.54,Clothing,2.5,885.0,Luxury,Average,16.966792376512704,3
+Smart Gadget 267,354.22,Electronics,1.0,774.0,Luxury,Poor,6.652863029353347,3
+Standard Item 268,186.15,Sports,4.3,821.0,Premium,Excellent,28.86048369874157,0
+Budget Item 269,153.86,Home & Kitchen,1.5,384.0,Premium,Poor,8.929865001431677,3
+Pro Device 270,406.59,Home & Kitchen,2.1,171.0,Luxury,Average,10.809738401308252,1
+Deluxe Device 271,406.96,Books,1.1,375.0,Luxury,Poor,6.522548057728884,3
+Premium Product 272,434.87,Sports,2.7,684.0,Luxury,Average,17.62943086330801,2
+Luxury Product 273,457.49,Clothing,4.4,361.0,Luxury,Excellent,25.923234532033398,2
+Luxury Product 274,260.56,Electronics,2.6,558.0,Premium,Average,16.44798863020326,3
+Elite Product 275,255.74,Books,1.7,890.0,Premium,Poor,11.546985526700375,3
+Standard Gadget 276,401.16,Home & Kitchen,4.0,140.0,Luxury,Good,19.795039561512674,2
+Deluxe Item 277,328.48,Clothing,4.2,886.0,Luxury,Excellent,28.508948925700235,2
+Elite Tool 278,353.96,Clothing,1.7,917.0,Luxury,Poor,11.597735564054833,3
+Standard Tool 279,399.94,Electronics,4.1,117.0,Luxury,Excellent,19.559806960309224,2
+Premium Device 280,446.1,Home & Kitchen,4.8,276.0,Luxury,Excellent,26.995284029699224,2
+Standard Item 281,175.62,Sports,1.7,725.0,Premium,Poor,11.198835025202152,3
+Elite Tool 282,194.04,Clothing,4.1,219.0,Premium,Excellent,22.113872940044683,0
+Luxury Gadget 283,56.05,Electronics,3.8,904.0,Mid-Range,Good,25.870152786059716,0
+Classic Tool 284,293.36,Sports,2.9,25.0,Premium,Average,9.448479960262297,1
+Pro Product 285,27.61,Home & Kitchen,1.2,520.0,Budget,Poor,7.50690005010404,3
+Standard Item 286,238.14,Clothing,1.3,782.0,Premium,Poor,8.662072504788044,3
+Luxury Device 287,275.9,Sports,4.4,9.0,Premium,Excellent,10.131374409173803,1
+Budget Gadget 288,150.41,Sports,5.0,983.0,Premium,Excellent,34.45812948526127,0
+Premium Tool 289,299.51,Sports,3.7,377.0,Premium,Good,21.959108523792477,2
+Deluxe Item 290,24.95,Clothing,2.8,632.0,Budget,Average,18.06131718200369,0
+Budget Device 291,28.3,Clothing,3.6,636.0,Budget,Good,23.244370760059788,0
+Elite Device 292,413.07,Books,3.4,681.0,Luxury,Good,22.18510083666777,2
+Deluxe Item 293,186.49,Home & Kitchen,2.5,583.0,Premium,Average,15.924752457070568,3
+Luxury Device 294,72.26,Electronics,1.3,151.0,Mid-Range,Poor,6.53104467710016,1
+Premium Device 295,265.9,Sports,4.3,719.0,Premium,Excellent,28.290780211643433,0
+Deluxe Gadget 296,387.3,Books,2.5,48.0,Luxury,Average,9.729550745276565,1
+Budget Device 297,115.75,Electronics,4.3,153.0,Mid-Range,Excellent,21.658896190378606,0
+Luxury Item 298,315.22,Books,2.0,0.0,Luxury,Poor,0.0,1
+Budget Item 299,51.82,Clothing,1.0,292.0,Mid-Range,Poor,5.680172609017068,3
+Elite Tool 300,35.32,Sports,1.6,579.0,Budget,Poor,10.180844965664745,3
+Elite Product 301,270.36,Electronics,2.9,49.0,Premium,Average,11.344866715741622,1
+Deluxe Device 302,274.91,Electronics,4.8,663.0,Premium,Excellent,31.19175431748688,2
+Pro Product 303,322.34,Electronics,1.4,530.0,Luxury,Poor,8.784666829738713,3
+Elite Device 304,365.78,Electronics,4.4,611.0,Luxury,Excellent,28.233622043054236,2
+Smart Product 305,488.17,Electronics,3.1,59.0,Luxury,Good,12.692468142888512,1
+Classic Device 306,262.99,Books,4.3,166.0,Premium,Excellent,22.007373393392047,2
+Budget Product 307,168.25,Sports,2.2,201.0,Premium,Average,11.678188934282652,1
+Deluxe Gadget 308,399.64,Clothing,3.1,856.0,Luxury,Good,20.93565754765312,2
+Premium Item 309,142.71,Clothing,4.1,145.0,Mid-Range,Excellent,20.432787149004177,1
+Elite Device 310,225.1,Clothing,1.9,914.0,Premium,Poor,12.95595572402349,3
+Deluxe Gadget 311,48.44,Clothing,1.5,675.0,Budget,Poor,9.774289614064447,3
+Classic Tool 312,22.42,Books,4.5,969.0,Budget,Excellent,30.947832321738428,0
+Budget Gadget 313,481.7,Home & Kitchen,4.9,992.0,Luxury,Excellent,33.81358025382135,2
+Smart Product 314,419.63,Sports,1.1,438.0,Luxury,Poor,6.692949354382689,3
+Luxury Device 315,351.03,Electronics,3.9,241.0,Luxury,Good,21.406857132011076,2
+Modern Item 316,210.39,Home & Kitchen,4.6,0.0,Premium,Excellent,0.0,1
+Premium Device 317,94.91,Clothing,4.4,686.0,Mid-Range,Excellent,28.74227088577834,0
+Classic Gadget 318,86.65,Home & Kitchen,4.9,560.0,Mid-Range,Excellent,31.015632437061214,0
+Smart Item 319,132.62,Sports,4.0,482.0,Mid-Range,Good,24.72006661461029,0
+Classic Item 320,279.12,Electronics,2.8,107.0,Premium,Average,13.109967435947816,1
+Standard Device 321,360.15,Electronics,2.2,225.0,Luxury,Average,11.925176998399031,1
+Standard Gadget 322,333.5,Sports,2.3,672.0,Luxury,Average,14.977014258182873,3
+Pro Device 323,147.17,Sports,3.1,630.0,Mid-Range,Good,19.98664817387776,0
+Smart Device 324,477.88,Clothing,4.0,660.0,Luxury,Good,25.975015359406743,2
+Standard Tool 325,371.57,Electronics,1.8,976.0,Luxury,Poor,12.392075973677008,3
+Elite Item 326,281.63,Home & Kitchen,4.5,661.0,Premium,Excellent,29.228695001716538,2
+Standard Product 327,309.74,Books,3.9,431.0,Luxury,Good,23.666859794152032,2
+Standard Item 328,215.6,Books,3.3,804.0,Premium,Good,22.07977951548126,0
+Modern Device 329,131.39,Sports,2.9,654.0,Mid-Range,Average,18.80544218334223,0
+Smart Tool 330,184.43,Clothing,3.2,418.0,Premium,Good,19.321186943750842,0
+Standard Tool 331,381.34,Books,1.6,987.0,Luxury,Poor,11.03309231639659,3
+Modern Device 332,17.05,Electronics,1.8,454.0,Budget,Poor,11.01653535411171,3
+Luxury Device 333,66.88,Sports,1.4,159.0,Mid-Range,Poor,7.105243341327356,1
+Pro Product 334,32.54,Home & Kitchen,1.6,522.0,Budget,Poor,10.015330342503878,3
+Modern Device 335,29.96,Sports,2.8,649.0,Budget,Average,18.13552261609111,0
+Luxury Tool 336,429.18,Home & Kitchen,3.1,968.0,Luxury,Good,21.316420296861377,2
+Luxury Item 337,354.79,Sports,1.1,589.0,Luxury,Poor,7.018134790589742,3
+Luxury Device 338,242.35,Sports,4.2,76.0,Premium,Excellent,18.243982771785475,1
+Smart Gadget 339,57.94,Sports,2.2,508.0,Mid-Range,Average,13.711385636411151,3
+Smart Tool 340,250.89,Home & Kitchen,4.6,440.0,Premium,Excellent,28.00960642705549,0
+Modern Gadget 341,242.0,Home & Kitchen,4.9,253.0,Premium,Excellent,27.132937908390833,0
+Deluxe Product 342,94.87,Sports,1.7,920.0,Mid-Range,Poor,11.60328206163402,3
+Premium Device 343,222.59,Books,2.8,769.0,Premium,Average,18.60989344157364,3
+Classic Device 344,205.27,Clothing,1.0,319.0,Premium,Poor,5.768320995793772,3
+Premium Device 345,311.77,Clothing,3.4,802.0,Luxury,Good,22.740406027418988,2
+Standard Gadget 346,321.2,Clothing,3.4,262.0,Luxury,Good,18.9453237094044,1
+Premium Tool 347,32.2,Home & Kitchen,2.0,596.0,Budget,Poor,12.783834226785205,3
+Standard Device 348,193.56,Home & Kitchen,3.2,657.0,Premium,Good,20.765455780241016,0
+Budget Product 349,316.67,Books,1.9,834.0,Luxury,Poor,12.782120277216624,3
+Smart Tool 350,256.54,Clothing,1.6,553.0,Premium,Poor,10.107463498795655,3
+Pro Item 351,429.68,Clothing,3.6,373.0,Luxury,Good,21.327320870692315,2
+Luxury Item 352,332.76,Sports,2.3,636.0,Luxury,Average,14.850570207815974,3
+Modern Tool 353,89.84,Home & Kitchen,3.4,166.0,Mid-Range,Good,17.401178962216967,1
+Classic Gadget 354,44.58,Clothing,2.7,936.0,Budget,Average,18.47524486204374,0
+Smart Gadget 355,324.79,Books,4.9,752.0,Luxury,Excellent,32.45791961621948,2
+Luxury Tool 356,22.99,Books,1.6,458.0,Budget,Poor,9.806480336096874,3
+Budget Item 357,297.03,Clothing,2.9,998.0,Premium,Average,20.029588858080807,2
+Standard Device 358,470.71,Home & Kitchen,3.7,279.0,Luxury,Good,20.848721531726223,2
+Modern Gadget 359,291.98,Books,2.6,699.0,Premium,Average,17.032808871112852,3
+Luxury Product 360,200.2,Sports,4.9,301.0,Premium,Excellent,27.981092385136865,0
+Smart Item 361,325.21,Books,3.9,530.0,Luxury,Good,24.47157188284356,2
+Smart Product 362,234.54,Electronics,3.6,579.0,Premium,Good,22.906901172745673,0
+Pro Gadget 363,277.35,Electronics,4.0,217.0,Premium,Good,21.537980251156355,2
+Deluxe Gadget 364,471.32,Home & Kitchen,4.8,101.0,Luxury,Excellent,22.1998695037645,2
+Premium Item 365,199.19,Clothing,4.6,553.0,Premium,Excellent,29.058957559037506,0
+Classic Device 366,480.98,Home & Kitchen,3.9,287.0,Luxury,Good,22.08554587253019,2
+Classic Tool 367,453.62,Home & Kitchen,4.0,166.0,Luxury,Good,20.47197524966702,2
+Classic Gadget 368,105.94,Home & Kitchen,1.6,620.0,Mid-Range,Poor,10.290129731093566,3
+Classic Device 369,43.99,Home & Kitchen,1.4,35.0,Budget,Poor,5.016926513838554,1
+Modern Tool 370,59.38,Sports,3.3,743.0,Mid-Range,Good,21.8197354149492,0
+Premium Item 371,18.93,Sports,1.1,740.0,Budget,Poor,7.268800687825696,3
+Deluxe Tool 372,56.28,Books,2.9,352.0,Mid-Range,Average,17.01275736510656,1
+Modern Device 373,344.67,Electronics,1.8,675.0,Luxury,Poor,11.729147536877337,3
+Budget Product 374,44.88,Home & Kitchen,2.4,898.0,Budget,Average,16.323079282731886,3
+Elite Gadget 375,166.3,Books,4.1,72.0,Premium,Excellent,17.5908837087084,1
+Smart Item 376,423.99,Electronics,4.8,647.0,Luxury,Excellent,31.074675342490917,2
+Elite Tool 377,21.4,Clothing,1.3,352.0,Budget,Poor,7.626408474013286,3
+Smart Item 378,409.09,Sports,3.1,890.0,Luxury,Good,21.056267725159508,2
+Premium Device 379,148.11,Electronics,4.5,69.0,Mid-Range,Excellent,19.118228589222117,1
+Modern Gadget 380,67.9,Clothing,1.3,424.0,Mid-Range,Poor,7.867715919601743,3
+Pro Item 381,351.4,Electronics,4.3,998.0,Luxury,Excellent,29.69904554818878,2
+Premium Gadget 382,318.18,Sports,2.4,707.0,Luxury,Average,15.749865824864926,3
+Modern Tool 383,439.96,Sports,2.3,780.0,Luxury,Average,15.319322844631277,3
+Luxury Product 384,370.18,Books,4.9,560.0,Luxury,Excellent,31.015632437061214,2
+Premium Item 385,403.71,Home & Kitchen,1.8,827.0,Luxury,Poor,12.094223677893467,3
+Budget Item 386,148.2,Electronics,3.8,641.0,Mid-Range,Good,24.56543555402185,0
+Luxury Item 387,96.95,Electronics,4.3,955.0,Mid-Range,Excellent,29.509859026121024,0
+Budget Gadget 388,377.8,Clothing,1.2,516.0,Luxury,Poor,7.497651449410115,3
+Classic Item 389,405.35,Sports,3.7,427.0,Luxury,Good,22.41875582365265,2
+Luxury Tool 390,495.35,Electronics,4.8,538.0,Luxury,Excellent,30.190634740363187,2
+Deluxe Gadget 391,212.18,Sports,1.5,159.0,Premium,Poor,7.61276072285074,1
+Budget Product 392,192.29,Electronics,4.6,148.0,Premium,Excellent,23.01815300734911,0
+Luxury Gadget 393,390.44,Books,3.4,0.0,Luxury,Good,0.0,1
+Deluxe Gadget 394,176.99,Home & Kitchen,3.5,229.0,Premium,Good,19.033277581231186,1
+Elite Item 395,466.07,Electronics,3.5,711.0,Luxury,Good,22.988272689941915,2
+Pro Tool 396,430.62,Sports,2.2,561.0,Luxury,Average,13.92930406976612,3
+Classic Item 397,220.21,Books,4.7,66.0,Premium,Excellent,19.76205531113754,1
+Modern Device 398,377.93,Electronics,4.8,811.0,Luxury,Excellent,32.15760163277605,2
+Luxury Gadget 399,379.73,Clothing,3.5,380.0,Luxury,Good,20.799797812943453,2
+Premium Device 400,60.53,Home & Kitchen,4.1,57.0,Mid-Range,Excellent,16.64781634324032,1
+Pro Gadget 401,452.25,Electronics,3.4,258.0,Luxury,Good,18.893215409778428,2
+Deluxe Gadget 402,257.57,Books,2.9,341.0,Premium,Average,16.920951137481552,1
+Luxury Product 403,414.96,Clothing,3.6,837.0,Luxury,Good,24.2316651617355,2
+Deluxe Tool 404,166.82,Books,3.2,129.0,Premium,Good,15.576110241457863,1
+Smart Product 405,448.81,Books,3.4,726.0,Luxury,Good,22.402350023613966,2
+Standard Item 406,200.71,Clothing,4.1,171.0,Premium,Excellent,21.104727354935154,1
+Standard Tool 407,15.31,Books,2.9,769.0,Budget,Average,19.274532493058413,0
+Luxury Item 408,453.64,Clothing,1.2,613.0,Luxury,Poor,7.7039939137765705,3
+Elite Device 409,54.73,Electronics,1.7,208.0,Mid-Range,Poor,9.081968228340179,1
+Classic Item 410,166.46,Clothing,2.8,802.0,Premium,Average,18.72739319905093,0
+Premium Device 411,475.53,Clothing,3.9,353.0,Luxury,Good,22.890257961221717,2
+Smart Tool 412,475.8,Home & Kitchen,3.4,470.0,Luxury,Good,20.92651751965582,2
+Budget Item 413,290.98,Clothing,3.6,797.0,Premium,Good,24.05559095081931,2
+Elite Gadget 414,319.6,Clothing,2.9,115.0,Luxury,Average,13.785411554208457,1
+Pro Tool 415,229.74,Electronics,3.5,263.0,Premium,Good,19.515821861012107,1
+Smart Tool 416,153.67,Home & Kitchen,2.3,661.0,Premium,Average,14.939110778655118,3
+Pro Device 417,171.05,Sports,2.9,811.0,Premium,Average,19.428550986468867,0
+Luxury Item 418,339.53,Electronics,4.0,441.0,Luxury,Good,24.36523952831079,2
+Modern Device 419,378.66,Electronics,4.5,547.0,Luxury,Excellent,28.37823879126607,2
+Modern Gadget 420,397.87,Sports,3.1,452.0,Luxury,Good,18.959265588997408,2
+Pro Gadget 421,396.91,Clothing,1.2,844.0,Luxury,Poor,8.087203952828608,3
+Premium Gadget 422,54.69,Books,1.6,476.0,Mid-Range,Poor,9.868026385421347,3
+Modern Tool 423,252.27,Home & Kitchen,1.1,286.0,Premium,Poor,6.225430437335584,3
+Standard Device 424,38.2,Books,3.6,302.0,Budget,Good,20.56943809983373,0
+Classic Product 425,279.27,Sports,2.3,310.0,Premium,Average,13.201523698012236,1
+Luxury Product 426,226.35,Electronics,3.2,207.0,Premium,Good,17.08012185504422,1
+Deluxe Product 427,444.98,Electronics,3.0,617.0,Luxury,Average,19.27946537237307,2
+Pro Tool 428,181.95,Home & Kitchen,1.3,445.0,Premium,Poor,7.930414637626084,3
+Premium Device 429,67.36,Electronics,2.6,669.0,Mid-Range,Average,16.91892205220103,0
+Premium Device 430,80.07,Electronics,1.9,632.0,Mid-Range,Poor,12.255893802073933,3
+Modern Product 431,383.14,Home & Kitchen,2.7,54.0,Luxury,Average,10.819799600127674,1
+Smart Product 432,312.93,Home & Kitchen,1.8,911.0,Luxury,Poor,12.268151982133796,3
+Elite Item 433,59.55,Sports,4.4,11.0,Mid-Range,Excellent,10.933589259067203,1
+Classic Tool 434,51.21,Electronics,1.7,656.0,Mid-Range,Poor,11.029062831423836,3
+Smart Tool 435,353.47,Electronics,4.8,399.0,Luxury,Excellent,28.75902982611831,2
+Modern Gadget 436,45.65,Sports,2.7,907.0,Budget,Average,18.390359822223495,0
+Elite Product 437,412.71,Clothing,3.1,647.0,Luxury,Good,20.06906115869205,2
+Deluxe Tool 438,356.06,Clothing,3.5,979.0,Luxury,Good,24.106434000826162,2
+Luxury Device 439,49.86,Clothing,3.9,514.0,Budget,Good,24.35225091258857,0
+Budget Product 440,51.57,Sports,4.1,655.0,Mid-Range,Excellent,26.59325923467076,0
+Elite Product 441,493.45,Electronics,3.0,541.0,Luxury,Average,18.88579800431894,2
+Budget Tool 442,193.39,Sports,3.2,236.0,Premium,Good,17.49779245163242,1
+Deluxe Device 443,191.61,Sports,3.1,278.0,Premium,Good,17.456756523646234,1
+Standard Tool 444,408.27,Clothing,3.4,347.0,Luxury,Good,19.897488431233214,2
+Premium Item 445,474.15,Books,1.1,626.0,Luxury,Poor,7.085041194696213,3
+Pro Gadget 446,493.14,Electronics,2.6,103.0,Luxury,Average,12.07541633776757,1
+Deluxe Product 447,379.16,Clothing,3.4,629.0,Luxury,Good,21.915447385910966,2
+Pro Item 448,194.37,Books,3.4,516.0,Premium,Good,21.24334577332866,0
+Pro Gadget 449,50.92,Books,4.2,979.0,Mid-Range,Excellent,28.927720800991395,0
+Smart Device 450,390.8,Home & Kitchen,3.6,871.0,Luxury,Good,24.374841926072328,2
+Premium Device 451,283.62,Electronics,5.0,247.0,Premium,Excellent,27.567143730824913,2
+Budget Tool 452,217.87,Books,2.1,363.0,Premium,Average,12.384023122037156,1
+Classic Item 453,454.11,Clothing,2.4,0.0,Luxury,Average,0.0,1
+Luxury Tool 454,64.49,Home & Kitchen,2.5,632.0,Mid-Range,Average,16.12617605536044,3
+Premium Tool 455,251.39,Electronics,2.9,285.0,Premium,Average,16.40237625137757,1
+Premium Gadget 456,15.56,Sports,4.3,148.0,Budget,Excellent,21.516969115565473,0
+Luxury Gadget 457,239.64,Clothing,1.9,83.0,Premium,Poor,8.418551917802295,1
+Budget Device 458,37.59,Books,4.1,0.0,Budget,Excellent,0.0,1
+Pro Tool 459,68.22,Books,2.6,405.0,Mid-Range,Average,15.616518214964506,1
+Modern Product 460,67.59,Clothing,3.4,977.0,Mid-Range,Good,23.41073287811838,0
+Modern Tool 461,328.11,Books,3.5,455.0,Luxury,Good,21.428724833300354,2
+Elite Device 462,375.56,Home & Kitchen,2.5,742.0,Luxury,Average,16.526740111794396,3
+Smart Gadget 463,295.85,Electronics,3.1,799.0,Premium,Good,20.722296355770574,2
+Modern Tool 464,481.46,Home & Kitchen,2.7,160.0,Luxury,Average,13.719791785458051,1
+Budget Product 465,193.69,Books,1.3,783.0,Premium,Poor,8.66373172645553,3
+Budget Tool 466,150.0,Sports,2.7,459.0,Mid-Range,Average,16.554311521604482,1
+Budget Gadget 467,435.61,Electronics,1.4,549.0,Luxury,Poor,8.833885589517122,3
+Premium Tool 468,119.56,Electronics,3.1,499.0,Mid-Range,Good,19.265285105108795,0
+Premium Gadget 469,481.98,Clothing,3.4,737.0,Luxury,Good,22.453409003641607,2
+Smart Device 470,15.96,Clothing,3.3,508.0,Budget,Good,20.567078454616723,0
+Premium Tool 471,485.24,Sports,3.7,653.0,Luxury,Good,23.987497200391637,2
+Modern Tool 472,31.15,Electronics,1.4,803.0,Budget,Poor,9.365438976850552,3
+Classic Device 473,446.66,Sports,3.6,480.0,Luxury,Good,22.23312217238074,2
+Elite Item 474,268.57,Clothing,2.2,662.0,Premium,Average,14.292904978408899,3
+Elite Gadget 475,496.55,Clothing,2.6,113.0,Luxury,Average,12.314115965825689,1
+Budget Tool 476,46.16,Electronics,4.4,748.0,Budget,Excellent,29.122451527475768,0
+Classic Gadget 477,281.39,Home & Kitchen,3.1,577.0,Premium,Good,19.714678992884373,2
+Deluxe Device 478,484.96,Books,3.4,360.0,Luxury,Good,20.022185058331793,2
+Smart Tool 479,266.32,Clothing,3.4,340.0,Premium,Good,19.828400422763956,1
+Luxury Product 480,318.41,Clothing,2.6,769.0,Luxury,Average,17.280615338604097,3
+Smart Tool 481,350.92,Home & Kitchen,1.9,986.0,Luxury,Poor,13.099873074923615,3
+Elite Gadget 482,232.73,Home & Kitchen,3.1,760.0,Premium,Good,20.56736340937123,0
+Pro Device 483,317.5,Sports,4.5,968.0,Luxury,Excellent,30.94319075350845,2
+Deluxe Item 484,296.31,Sports,2.8,448.0,Premium,Average,17.099664085678313,1
+Smart Device 485,451.57,Books,2.3,842.0,Luxury,Average,15.495024003404266,3
+Pro Gadget 486,32.27,Books,2.8,834.0,Budget,Average,18.83680882958239,0
+Modern Gadget 487,147.67,Electronics,3.7,179.0,Mid-Range,Good,19.21394034829378,1
+Elite Device 488,475.7,Sports,1.6,701.0,Luxury,Poor,10.486293446441298,3
+Smart Device 489,446.23,Clothing,2.8,406.0,Luxury,Average,16.824676919239263,2
+Classic Item 490,233.27,Sports,3.4,665.0,Premium,Good,22.104384879837323,0
+Smart Tool 491,313.86,Clothing,4.8,195.0,Luxury,Excellent,25.33495036430648,2
+Modern Product 492,145.92,Home & Kitchen,2.0,465.0,Mid-Range,Poor,12.288371268251291,3
+Deluxe Gadget 493,102.18,Sports,2.4,310.0,Mid-Range,Average,13.77550298923016,1
+Elite Product 494,237.21,Home & Kitchen,2.5,261.0,Premium,Average,13.920861259402741,1
+Budget Product 495,183.14,Books,3.4,418.0,Premium,Good,20.528761127735265,0
+Elite Item 496,295.99,Books,2.4,405.0,Premium,Average,14.415247583044158,1
+Elite Product 497,48.09,Electronics,3.1,938.0,Budget,Good,21.218927985545616,0
+Classic Device 498,487.45,Sports,4.1,142.0,Luxury,Excellent,20.347662984065618,2
+Elite Gadget 499,493.24,Home & Kitchen,3.8,341.0,Luxury,Good,22.172280800837896,2
